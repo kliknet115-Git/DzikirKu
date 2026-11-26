@@ -86,8 +86,8 @@ export const doaCategories: DoaCategory[] = [
     "id": "doa-pilihan",
     "icon": "✦",
     "title": "Doa-doa Pilihan",
-    "subtitle": "Kumpulan 38 doa pilihan dari Al-Qur’an dan hadis shahih",
-    "countLabel": "38 DOA",
+    "subtitle": "Kumpulan 48 doa pilihan dari Al-Qur’an dan hadis shahih",
+    "countLabel": "48 DOA",
     "items": [
       {
         "title": "Mengakui kesalahan dan memohon ampunan",
@@ -367,6 +367,86 @@ export const doaCategories: DoaCategory[] = [
         "latin": "Allāhumma innī as-aluka min khayri mā sa-alaka minhu nabiyyuka Muḥammadun ṣallallāhu ‘alayhi wa sallam, wa a‘ūdzu bika min syarri masta‘ādza minhu nabiyyuka Muḥammadun ṣallallāhu ‘alayhi wa sallam, wa antal-musta‘ān, wa ‘alaykal-balāgh, wa lā ḥawla wa lā quwwata illā billāh.",
         "meaning": "“Ya Allah, sesungguhnya aku memohon kepada-Mu kebaikan apa saja yang pernah diminta oleh Nabi-Mu Muhammad shallallahu 'alaihi wa sallam. Dan aku berlindung kepada-Mu dari keburukan apa saja yang Nabi-Mu Muhammad shallallahu 'alaihi wa sallam pernah berlindung darinya. Dan Engkaulah tempat meminta pertolongan, dan di tangan-Mulah penyampaian (keberhasilan), serta tidak ada daya dan kekuatan kecuali dengan pertolongan Allah.”",
         "note": "HR. At-Tirmidzi no. 3521 dari Abu Umamah radhiyallahu 'anhu (Hasan Shahih) · Sumber: https://hadits.in/tirmidzi/3521"
+      },
+      {
+        "title": "Perlindungan dari Ilmu yang Tidak Bermanfaat dan Doa yang Tidak Terkabul",
+        "subtitle": "Memohon perlindungan dari ilmu yang tidak bermanfaat, hati yang tidak khusyuk, jiwa yang tak pernah puas, dan doa yang tidak terkabul (HR. Muslim no. 2722)",
+        "arabic": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عِلْمٍ لَا يَنْفَعُ، وَمِنْ قَلْبٍ لَا يَخْشَعُ، وَمِنْ نَفْسٍ لَا تَشْبَعُ، وَمِنْ دَعْوَةٍ لَا يُسْتَجَابُ لَهَا.",
+        "latin": "Allāhumma innī a‘ūdzu bika min ‘ilmin lā yanfa‘, wa min qalbin lā yakhsya‘, wa min nafsin lā tasyba‘, wa min da‘watin lā yustajābu lahā.",
+        "meaning": "“Ya Allah, sesungguhnya aku berlindung kepada-Mu dari ilmu yang tidak bermanfaat, hati yang tidak khusyuk, jiwa yang tidak pernah puas, dan doa yang tidak terkabulkan.”",
+        "note": "Potongan akhir HR. Muslim no. 2722 dari Zaid bin Arqam radhiyallahu ‘anhu (Shahih) · Sumber: https://www.hadits.id/hadits/muslim/2722"
+      },
+      {
+        "title": "Memohon Dijauhkan dari Akhlak dan Perbuatan Buruk",
+        "subtitle": "Memohon dijauhkan dari akhlak, hawa nafsu, perbuatan, dan penyakit yang buruk (HR. Al-Hakim no. 1985 & At-Tirmidzi no. 3591)",
+        "arabic": "اللَّهُمَّ جَنِّبْنِي مُنْكَرَاتِ الْأَخْلَاقِ، وَالْأَهْوَاءِ، وَالْأَعْمَالِ، وَالْأَدْوَاءِ.",
+        "latin": "Allāhumma jannibnī munkarātil-akhlāqi wal-ahwā’i wal-a‘māli wal-adwā’i.",
+        "meaning": "“Ya Allah, jauhkanlah diriku dari akhlak-akhlak yang buruk, hawa nafsu yang buruk, perbuatan-perbuatan yang buruk, dan penyakit-penyakit yang buruk.”",
+        "note": "HR. Al-Hakim dalam Al-Mustadrak no. 1985 dari Ziyad bin ‘Ilaqah, dari pamannya Qutbah bin Malik radhiyallahu ‘anhu (Shahih menurut Al-Hakim, Adz-Dzahabi & Syaikh Al-Albani). Variasi matan tanpa 'wal-adwā’' (menggunakan 'a‘ūdzu bika') tercantum dalam HR. At-Tirmidzi no. 3591 · Sumber: https://www.hadits.id/hadits/tirmidzi/3591"
+      },
+      {
+        "title": "Memohon Ampun atas Kezaliman Diri",
+        "subtitle": "Doa yang diajarkan Nabi ﷺ kepada Abu Bakar Ash-Shiddiq r.a. untuk dibaca dalam shalat (HR. Bukhari no. 834 & Muslim no. 2705)",
+        "arabic": "اللَّهُمَّ إِنِّي ظَلَمْتُ نَفْسِي ظُلْمًا كَثِيرًا، وَلَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ، فَاغْفِرْ لِي مَغْفِرَةً مِنْ عِنْدِكَ، وَارْحَمْنِي، إِنَّكَ أَنْتَ الْغَفُورُ الرَّحِيمُ.",
+        "latin": "Allāhumma innī ẓalamtu nafsī ẓulman kaṡīrā, wa lā yaghfiruż-żunūba illā anta, faghfir lī maghfiratan min ‘indika, warḥamnī, innaka antal-ghafūrur-raḥīm.",
+        "meaning": "“Ya Allah, aku telah menzalimi diriku sendiri dengan kezaliman yang banyak. Tidak ada yang dapat mengampuni dosa-dosa kecuali Engkau. Maka ampunilah aku dengan ampunan dari sisi-Mu dan rahmatilah aku. Sesungguhnya Engkau Maha Pengampun lagi Maha Penyayang.”",
+        "note": "HR. Al-Bukhari no. 834 & HR. Muslim no. 2705 dari Abu Bakar Ash-Shiddiq radhiyallahu ‘anhu (Shahih Muttafaq ‘Alaih · Dianjurkan dibaca dalam shalat sebelum salam) · Sumber: https://www.hadits.id/hadits/bukhari/834"
+      },
+      {
+        "title": "Memohon Seluruh Kebaikan dan Perlindungan dari Seluruh Keburukan",
+        "subtitle": "Doa komprehensif (Jawāmi‘ul-Kalim) yang diajarkan Nabi ﷺ kepada ‘Aisyah r.a. (HR. Ibnu Majah no. 3846)",
+        "arabic": "اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنَ الْخَيْرِ كُلِّهِ، عَاجِلِهِ وَآجِلِهِ، مَا عَلِمْتُ مِنْهُ وَمَا لَمْ أَعْلَمْ، وَأَعُوذُ بِكَ مِنَ الشَّرِّ كُلِّهِ، عَاجِلِهِ وَآجِلِهِ، مَا عَلِمْتُ مِنْهُ وَمَا لَمْ أَعْلَمْ.\nاللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ خَيْرِ مَا سَأَلَكَ عَبْدُكَ وَنَبِيُّكَ، وَأَعُوذُ بِكَ مِنْ شَرِّ مَا عَاذَ بِهِ عَبْدُكَ وَنَبِيُّكَ.\nاللَّهُمَّ إِنِّي أَسْأَلُكَ الْجَنَّةَ وَمَا قَرَّبَ إِلَيْهَا مِنْ قَوْلٍ أَوْ عَمَلٍ، وَأَعُوذُ بِكَ مِنَ النَّارِ وَمَا قَرَّبَ إِلَيْهَا مِنْ قَوْلٍ أَوْ عَمَلٍ، وَأَسْأَلُكَ أَنْ تَجْعَلَ كُلَّ قَضَاءٍ قَضَيْتَهُ لِي خَيْرًا.",
+        "latin": "Allāhumma innī as’aluka minal-khayri kullihī, ‘ājilihī wa ājilihī, mā ‘alimtu minhu wa mā lam a‘lam, wa a‘ūdzu bika minasy-syarri kullihī, ‘ājilihī wa ājilihī, mā ‘alimtu minhu wa mā lam a‘lam. Allāhumma innī as’aluka min khayri mā sa’alaka ‘abduka wa nabiyyuka, wa a‘ūdzu bika min syarri mā ‘ādza bihī ‘abduka wa nabiyyuka. Allāhumma innī as’alukal-jannata wa mā qarraba ilaihā min qawlin aw ‘amal, wa a‘ūdzu bika minan-nāri wa mā qarraba ilaihā min qawlin aw ‘amal, wa as’aluka an taj‘ala kulla qaḍā’in qaḍaitahu lī khayrā.",
+        "meaning": "“Ya Allah, aku memohon kepada-Mu seluruh kebaikan, baik yang segera maupun yang akan datang, yang aku ketahui maupun yang tidak aku ketahui. Aku berlindung kepada-Mu dari seluruh keburukan, baik yang segera maupun yang akan datang, yang aku ketahui maupun yang tidak aku ketahui. Ya Allah, aku memohon kepada-Mu kebaikan yang dimohon oleh hamba dan Nabi-Mu, dan aku berlindung kepada-Mu dari keburukan yang dimintakan perlindungan darinya oleh hamba dan Nabi-Mu. Ya Allah, aku memohon surga dan segala ucapan serta perbuatan yang mendekatkan kepadanya, dan aku berlindung kepada-Mu dari neraka dan segala ucapan serta perbuatan yang mendekatkan kepadanya. Aku memohon kepada-Mu agar setiap ketetapan yang Engkau tetapkan bagiku menjadi kebaikan.”",
+        "note": "HR. Ibnu Majah no. 3846 dari ‘Aisyah radhiyallahu ‘anha (Shahih menurut Ibnu Hibban, Al-Hakim & Syaikh Al-Albani) · Sumber: https://www.hadits.id/hadits/ibnumajah/3846"
+      },
+      {
+        "title": "Memohon Perbaikan Agama, Dunia, dan Akhirat",
+        "subtitle": "Doa menyeluruh untuk kebaikan agama, kehidupan dunia, dan akhirat (HR. Muslim no. 2720)",
+        "arabic": "اللَّهُمَّ أَصْلِحْ لِي دِينِيَ الَّذِي هُوَ عِصْمَةُ أَمْرِي، وَأَصْلِحْ لِي دُنْيَايَ الَّتِي فِيهَا مَعَاشِي، وَأَصْلِحْ لِي آخِرَتِي الَّتِي فِيهَا مَعَادِي، وَاجْعَلِ الْحَيَاةَ زِيَادَةً لِي فِي كُلِّ خَيْرٍ، وَاجْعَلِ الْمَوْتَ رَاحَةً لِي مِنْ كُلِّ شَرٍّ.",
+        "latin": "Allāhumma aṣliḥ lī dīniyallażī huwa ‘iṣmatu amrī, wa aṣliḥ lī dunyāyallatī fīhā ma‘āsyī, wa aṣliḥ lī ākhiratī allatī fīhā ma‘ādī, waj‘alil-ḥayāta ziyādatan lī fī kulli khayr, waj‘alil-mauta rāḥatan lī min kulli syarr.",
+        "meaning": "“Ya Allah, perbaikilah agamaku yang menjadi penjaga urusanku. Perbaikilah duniaku yang menjadi tempat kehidupanku. Perbaikilah akhiratku yang menjadi tempat kembaliku. Jadikanlah kehidupan sebagai tambahan bagiku dalam setiap kebaikan, dan jadikanlah kematian sebagai istirahat bagiku dari segala keburukan.”",
+        "note": "HR. Muslim no. 2720 dari Abu Hurairah radhiyallahu ‘anhu (Shahih) · Sumber: https://www.hadits.id/hadits/muslim/2720"
+      },
+      {
+        "title": "Memohon Ampun atas Kesalahan yang Disengaja maupun Tidak Disengaja",
+        "subtitle": "Doa istighfar lengkap memohon ampunan atas segala dosa yang lalu maupun akan datang (HR. Bukhari no. 6398 & Muslim no. 2719)",
+        "arabic": "اللَّهُمَّ اغْفِرْ لِي خَطِيئَتِي وَجَهْلِي، وَإِسْرَافِي فِي أَمْرِي، وَمَا أَنْتَ أَعْلَمُ بِهِ مِنِّي.\nاللَّهُمَّ اغْفِرْ لِي جِدِّي وَهَزْلِي، وَخَطَئِي وَعَمْدِي، وَكُلُّ ذَلِكَ عِنْدِي.\nاللَّهُمَّ اغْفِرْ لِي مَا قَدَّمْتُ وَمَا أَخَّرْتُ، وَمَا أَسْرَرْتُ وَمَا أَعْلَنْتُ، وَمَا أَنْتَ أَعْلَمُ بِهِ مِنِّي، أَنْتَ الْمُقَدِّمُ وَأَنْتَ الْمُؤَخِّرُ، وَأَنْتَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ.",
+        "latin": "Allāhummaghfir lī khaṭī’atī wa jahlī, wa isrāfī fī amrī, wa mā anta a‘lamu bihī minnī. Allāhummaghfir lī jiddī wa hazlī, wa khaṭa’ī wa ‘amdī, wa kullu dzālika ‘indī. Allāhummaghfir lī mā qaddamtu wa mā akhkhartu, wa mā asrartu wa mā a‘lantu, wa mā anta a‘lamu bihī minnī. Antal-muqaddimu wa antal-mu’akhkhiru, wa anta ‘alā kulli syai’in qadīr.",
+        "meaning": "“Ya Allah, ampunilah kesalahanku, kebodohanku, sikap berlebih-lebihanku dalam urusanku, dan segala hal yang lebih Engkau ketahui daripada diriku. Ya Allah, ampunilah kesungguhanku dan candaku, kekeliruanku dan kesengajaanku; semua itu ada padaku. Ya Allah, ampunilah dosa yang telah lalu dan yang akan datang, yang kusembunyikan dan yang kutampakkan, serta segala hal yang lebih Engkau ketahui daripadaku. Engkaulah Yang Maha Mendahulukan dan Maha Mengakhirkan, dan Engkau Mahakuasa atas segala sesuatu.”",
+        "note": "HR. Al-Bukhari no. 6398 & HR. Muslim no. 2719 dari Abu Musa Al-Asy‘ari radhiyallahu ‘anhu (Shahih Muttafaq ‘Alaih) · Sumber: https://www.hadits.id/hadits/bukhari/6398"
+      },
+      {
+        "title": "Memohon kepada Allah dengan Nama-Nya yang Agung (Ismul A'zhom)",
+        "subtitle": "Bertawasul dengan kesaksian tauhid dan keesaan Allah (HR. Abu Dawud no. 1493 & At-Tirmidzi no. 3475)",
+        "arabic": "اللَّهُمَّ إِنِّي أَسْأَلُكَ بِأَنِّي أَشْهَدُ أَنَّكَ أَنْتَ اللَّهُ، لَا إِلَهَ إِلَّا أَنْتَ، الْأَحَدُ الصَّمَدُ، الَّذِي لَمْ يَلِدْ وَلَمْ يُولَدْ، وَلَمْ يَكُنْ لَهُ كُفُوًا أَحَدٌ.",
+        "latin": "Allāhumma innī as’aluka bi’annī asyhadu annaka antallāh, lā ilāha illā anta, al-Aḥad aṣ-Ṣamad, allażī lam yalid wa lam yūlad, wa lam yakun lahu kufuwan aḥad.",
+        "meaning": "“Ya Allah, sesungguhnya aku memohon kepada-Mu dengan kesaksianku bahwa Engkau adalah Allah. Tidak ada sesembahan yang berhak disembah selain Engkau, Yang Maha Esa, tempat bergantung segala sesuatu, yang tidak beranak dan tidak diperanakkan, serta tidak ada sesuatu pun yang setara dengan-Nya.”",
+        "note": "HR. Abu Dawud no. 1493, At-Tirmidzi no. 3475, An-Nasa’i & Ibnu Majah dari Buraidah radhiyallahu ‘anhu (Shahih menurut Ibnu Hibban & Syaikh Al-Albani) · Sumber: https://www.hadits.id/hadits/abudawud/1493"
+      },
+      {
+        "title": "Perlindungan dari Lilitan Utang dan Tekanan Musuh",
+        "subtitle": "Memohon perlindungan dari beratnya utang, kekalahan, dan kegembiraan musuh atas musibah (HR. An-Nasa'i no. 5475)",
+        "arabic": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ غَلَبَةِ الدَّيْنِ، وَغَلَبَةِ الْعَدُوِّ، وَشَمَاتَةِ الْأَعْدَاءِ.",
+        "latin": "Allāhumma innī a‘ūdzu bika min ghalabatid-dayn, wa ghalabatil-‘aduww, wa syamātatil-a‘dā’.",
+        "meaning": "“Ya Allah, aku berlindung kepada-Mu dari lilitan utang, tekanan musuh, dan kegembiraan musuh atas musibah yang menimpaku.”",
+        "note": "HR. An-Nasa’i no. 5475 (no. 5487–5488) dari Abdullah bin ‘Amr bin Al-‘Ash radhiyallahu ‘anhuma (Shahih menurut Al-Hakim, Adz-Dzahabi & Syaikh Al-Albani) · Sumber: https://www.hadits.id/hadits/nasai/5487"
+      },
+      {
+        "title": "Perlindungan dari Hilangnya Nikmat dan Datangnya Kemurkaan",
+        "subtitle": "Memohon perlindungan dari hilangnya nikmat, berubahnya kesehatan, dan murka Allah (HR. Muslim no. 2739)",
+        "arabic": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ زَوَالِ نِعْمَتِكَ، وَتَحَوُّلِ عَافِيَتِكَ، وَفُجَاءَةِ نِقْمَتِكَ، وَجَمِيعِ سَخَطِكَ.",
+        "latin": "Allāhumma innī a‘ūdzu bika min zawāli ni‘matika, wa taḥawwuli ‘āfiyatika, wa fujā’ati niqmatika, wa jamī‘i sakhaṭika.",
+        "meaning": "“Ya Allah, aku berlindung kepada-Mu dari hilangnya nikmat-Mu, berubahnya keselamatan dan kesehatan yang Engkau berikan, datangnya hukuman-Mu secara tiba-tiba, serta seluruh kemurkaan-Mu.”",
+        "note": "HR. Muslim no. 2739 dari Abdullah bin Umar radhiyallahu ‘anhuma (Shahih) · Sumber: https://www.hadits.id/hadits/muslim/2739"
+      },
+      {
+        "title": "Doa Memohon Cinta Allah",
+        "subtitle": "Memohon cinta Allah, cinta orang-orang yang mencintai-Nya, dan cinta amal yang mendekatkan kepada-Nya (HR. At-Tirmidzi no. 3235)",
+        "arabic": "اللَّهُمَّ إِنِّي أَسْأَلُكَ حُبَّكَ، وَحُبَّ مَنْ يُحِبُّكَ، وَحُبَّ عَمَلٍ يُقَرِّبُ إِلَى حُبِّكَ.",
+        "latin": "Allāhumma innī as’aluka ḥubbaka, wa ḥubba man yuḥibbuka, wa ḥubba ‘amalin yuqarribu ilā ḥubbika.",
+        "meaning": "“Ya Allah, aku memohon kepada-Mu cinta-Mu, cinta orang-orang yang mencintai-Mu, dan cinta amal yang dapat mendekatkan diriku kepada cinta-Mu.”",
+        "note": "Kutipan bagian doa dari HR. At-Tirmidzi no. 3235 dari Mu‘adz bin Jabal radhiyallahu ‘anhu (Hasan Shahih menurut Imam At-Tirmidzi · Shahih menurut Syaikh Al-Albani). Riwayat semakna (doa Nabi Daud a.s.) juga terdapat pada HR. At-Tirmidzi no. 3490 · Sumber: https://www.hadits.id/hadits/tirmidzi/3235"
       }
     ]
   },
